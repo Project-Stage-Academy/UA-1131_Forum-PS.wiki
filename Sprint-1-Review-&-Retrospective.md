@@ -1,18 +1,30 @@
-# Review
+# Sprint 1 Review
+
 ## Done
-Design DB scheme 
+* Start Django Project
+* Design DB scheme 
+* Sign Up
+* Edit Profile
+* JWT Authentication
+* Sign Out
 
 
 ## In Progress
-Dual Role Functionality
+* Dual Role Functionality
+* Error Handling
+* Notification
+* Subscription
+* User Tracking Activity
 
 ## Review
+* Chat
+* Company Models
+* Password Recovery
 
-
-
-
-
-
+## Ideas
+* Positions
+* Chat with DRF Channels & Observer
+* Activity Tracker [Admin]
 
 
 # Retrospective
