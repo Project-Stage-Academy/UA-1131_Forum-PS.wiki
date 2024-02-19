@@ -29,7 +29,9 @@
 
 # Retrospective
 ## What went well
-
-
+* Flexible reaction to new features
+* A lot of good ideas
+* Enthusiasm
 
 ## What needs improvement 
+* Lack of communication
