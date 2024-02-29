@@ -17,7 +17,7 @@
     "password": "yourpassword"
 }
 ```
-
+- expected Response:
 ***
 
 # 3. logout/
@@ -30,6 +30,7 @@
 # 4. api/token/refresh/
 
 - generates refresh token for authentication
+- expected Response:
 
 ***
 
@@ -60,5 +61,8 @@
     "get_email_newsletter": "false"
 }
 ```
+- expected Response:
+
+
 
 ***
