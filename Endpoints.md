@@ -45,4 +45,20 @@
 
 - retrieves the list of all companies
 
+## 6.1. companies/<int:pk>/
+
+## 6.2. companies/subscribe/
+
+- Method: POST
+
+- subscribes to company
+
+- raw data example for credentials:
+```
+{
+    "company": "1",
+    "get_email_newsletter": "false"
+}
+```
+
 ***
