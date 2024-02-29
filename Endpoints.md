@@ -54,7 +54,7 @@
 
 - subscribes to company
 
-- raw data example for credentials:
+- raw data example:
 ```
 {
     "company": "1",
