@@ -1,9 +1,10 @@
-1. admin/
+# 1. admin/
 
 - access to Django REST Framework admin panel
 
+***
 
-2. login/
+# 2. login/
 
 - Method: POST
 
@@ -17,18 +18,31 @@
 }
 ```
 
-3. logout/
+***
+
+# 3. logout/
 
 - blacklists the token and it's no more available for authentication
 
-4. api/token/refresh/
+***
+
+
+# 4. api/token/refresh/
 
 - generates refresh token for authentication
 
-5. messages/
+***
 
-6. companies/
+
+# 5. messages/
+
+***
+
+
+# 6. companies/
 
 - Method: GET
 
 - retrieves the list of all companies
+
+***
