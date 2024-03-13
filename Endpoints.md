@@ -18,6 +18,14 @@
 }
 ```
 - expected Response:
+```
+{
+    "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTcxMDQ0Mjk5NSwiaWF0IjoxNzEwMzU2NTk1LCJqdGkiOiIyOTI3ZmRiNmEzZTM0MjYwYWFjODc3N2ZjM2FlMTg0YSIsInVzZXJfaWQiOjN9.Bd44Pa3jeDU7UhBNYReelYpDgwEdt34tfzuBg-A9l0M",
+    "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzEwMzYwMTk1LCJpYXQiOjE3MTAzNTY1OTUsImp0aSI6IjFjNzAwYTI2NjkwNDQ3MmVhMjhmNmFkZDJjYTA5NGY5IiwidXNlcl9pZCI6M30.KqbMzH8xXOPVrbg9Kkl2tmusi2pi2gjvnbSNHI36SfM",
+    "user_id": 3,
+    "email": "rudeyko.oleksiy@gmail.com"
+}
+```
 ***
 
 # 3. logout/
